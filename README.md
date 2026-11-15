@@ -1,5 +1,11 @@
 # Obsidian Another Quick Switcher Plugin
 
+> [!IMPORTANT]
+> I rarely use Obsidian anymore.
+>
+> - Maintenance is limited to fixes for reported security vulnerabilities.
+> - No new features or non-security bug fixes are planned.
+
 [![release](https://img.shields.io/github/release/tadashi-aikawa/obsidian-another-quick-switcher.svg)](https://github.com/tadashi-aikawa/obsidian-another-quick-switcher/releases/latest)
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/tadashi-aikawa/obsidian-another-quick-switcher)
 [![Tests](https://github.com/tadashi-aikawa/obsidian-another-quick-switcher/workflows/Tests/badge.svg)](https://github.com/tadashi-aikawa/obsidian-another-quick-switcher/actions)
